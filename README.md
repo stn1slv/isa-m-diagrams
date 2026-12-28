@@ -1,4 +1,6 @@
-# SAP ISA-M Integration Diagram Templates
+<p align="center">
+  <img src=".docs/images/banner.png" alt="isa-m-diagrams: Draw.io templates for SAP ISA-M" width="800">
+</p>
 
 ## Overview
 
